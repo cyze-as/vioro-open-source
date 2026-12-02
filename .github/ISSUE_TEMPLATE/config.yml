@@ -2,4 +2,4 @@ blank_issues_enabled: false
 contact_links:
   - name: Vioro for Open Source Program & Badge Kit
     url: https://vioro.io/open-source/
-    about: Review eligibility rules, Deep Audit coverage, and copy dark/light static SVG badges.
+    about: Review eligibility rules, Deep Audit coverage, and copy static SVG badges or a plain-text attribution link.
